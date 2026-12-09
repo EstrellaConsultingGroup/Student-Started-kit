@@ -1,0 +1,129 @@
+{
+ "creator-punchy": {
+  "about": "Classic high-retention creator edit: tight jump cuts, alternating punch-ins with whooshes, big bold captions with the spoken word highlighted, a slam word behind you.",
+  "grade": "punchy",
+  "camera": "alternate",
+  "zoom": 1.16,
+  "punch_sfx": "whoosh",
+  "captions": "pop",
+  "caption_pos": "low",
+  "behind": "kinetic",
+  "behind_count": 2,
+  "moments": [
+   "sticker"
+  ],
+  "stickers": [
+   "burst",
+   "sparkle"
+  ],
+  "emphasis_gap": 4.5,
+  "finish": {
+   "vignette": 0.18
+  },
+  "jumpcut": true
+ },
+ "editing-details": {
+  "about": "The polish pass: jump cuts, gentle alternating zooms with soft whooshes, clean captions, a progress bar, subtle grade and vignette. Small details that add up.",
+  "grade": "clean",
+  "camera": "gentle",
+  "zoom": 1.07,
+  "punch_sfx": "whoosh",
+  "captions": "clean",
+  "caption_pos": "low",
+  "progress": true,
+  "accent": "#ffd60a",
+  "finish": {
+   "vignette": 0.14,
+   "grain": 0.015
+  },
+  "jumpcut": true
+ },
+ "ugc-storytelling": {
+  "about": "Native, authentic UGC: almost no grade, platform-style white box captions in sentence case, a hook box on top for the first 3 seconds. Nothing flashy.",
+  "grade": "ugc",
+  "captions": "box",
+  "caption_pos": "mid",
+  "hook": true,
+  "hook_style": "box",
+  "jumpcut": true
+ },
+ "motion-storytelling": {
+  "about": "Cinematic motion story: slow pushes, giant kinetic words slamming in behind you, warm film look with light leaks, flash transitions, elegant serif captions.",
+  "grade": "film-warm",
+  "camera": "push",
+  "zoom": 1.1,
+  "captions": "serif",
+  "caption_pos": "low",
+  "behind": "kinetic",
+  "behind_count": 3,
+  "accent": "#fff4e0",
+  "transitions": "flash",
+  "flash_color": "#ffffff",
+  "finish": {
+   "grain": 0.04,
+   "vignette": 0.3,
+   "leak": 0.35
+  }
+ },
+ "sticker-transitions": {
+  "about": "Colourful sticker wipes between every sentence, die-cut stickers on key words, bubbly captions, zoom changes hidden under the wipes.",
+  "grade": "punchy",
+  "camera": "alternate",
+  "zoom": 1.14,
+  "captions": "sticker",
+  "caption_pos": "low",
+  "transitions": "wipe",
+  "wipe_mix": true,
+  "moments": [
+   "sticker"
+  ],
+  "stickers": [
+   "burst",
+   "star",
+   "label",
+   "sparkle"
+  ],
+  "emphasis_gap": 3.0,
+  "finish": {
+   "vignette": 0.1
+  }
+ },
+ "tech-walkthrough": {
+  "about": "Clean tech explainer: cool crisp grade, viewfinder frame with REC and timecode, code-style chips typing out key words, mono captions on dark pills.",
+  "grade": "tech",
+  "camera": "gentle",
+  "zoom": 1.08,
+  "punch_sfx": "click",
+  "captions": "mono",
+  "caption_pos": "low",
+  "accent": "#50dcff",
+  "frame": "tech",
+  "moments": [
+   "callout"
+  ],
+  "emphasis_gap": 3.5,
+  "finish": {
+   "vignette": 0.15
+  }
+ },
+ "glass-pro": {
+  "about": "Polished frosted glass for professional talking heads: a clean bright grade, captions on frosted-glass pills that blur what's behind them, glass quote cards with your key line, gentle punch-ins and an azure progress bar.",
+  "theme": "glass",
+  "grade": "glass",
+  "camera": "gentle",
+  "zoom": 1.08,
+  "punch_sfx": "whoosh",
+  "captions": "glass",
+  "moments": [
+   "quote"
+  ],
+  "quote_theme": "glass",
+  "emphasis_gap": 7.0,
+  "progress": true,
+  "accent": "#3d7bff",
+  "finish": {
+   "vignette": 0.12
+  },
+  "jumpcut": true
+ }
+}
